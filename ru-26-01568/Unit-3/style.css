@@ -39,6 +39,10 @@ body {
     box-shadow: 0 22px 44px rgba(37, 99, 235, 0.28);
 }
 
+.student-card.is-selected {
+    outline: 4px solid #93c5fd;
+}
+
 .avatar {
     width: 180px;
     height: 180px;
