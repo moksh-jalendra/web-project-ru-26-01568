@@ -98,7 +98,7 @@ Unit-5 can be published from the repository:
 3. Under **Build and deployment**, select **Deploy from a branch**.
 4. Select `main` and `/ (root)`, then save.
 5. After deployment, open:
-   `https://moksh-jalendra.github.io/web-project-ru-26-01568/Unit-5/`
+   `https://moksh-jalendra.github.io/web-project-ru-26-01568/ru-26-01568/Unit-5/`
 6. Test the published page on desktop and mobile.
 
 ## Submission Checklist
